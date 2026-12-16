@@ -1,0 +1,29 @@
+[acao]
+-create a script to create a table in postgresql
+
+[contexto]
+-the first table is a tabel to save a pokemon tcg card
+-the second table is a table to save colections set
+
+connect to tables with foreing key
+
+[informacoes]
+first table: tbl_cards
+-id
+-hp
+-name
+-type
+-stage
+-info
+-attack
+-dammage
+-week
+-resis.
+-retreat
+-cardnumberincollection
+
+second table: tbl_collections
+-id
+-collectionsetname
+-release date
+-totalcardsincollection

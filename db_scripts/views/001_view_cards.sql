@@ -1,0 +1,16 @@
+SELECT 
+    id,
+    hp,
+    name,
+    type_name,
+    stage_name,
+    info,
+    attack,
+    damage,
+    weakness,
+    resistance,
+    retreat,
+    cardNumberInCollection,
+    collection_name
+FROM 
+    vw_cards_completos;
